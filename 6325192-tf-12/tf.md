@@ -44,3 +44,20 @@ Description completa: texto detalhado incluído no código final (o que faz; qua
 
 - Enunciado: https://github.com/luan-tavares/unifaat-2026-frontend/tree/main/aulas/12
 - Código: https://github.com/iHawlKz7/unifaat-2026-frontend/tree/6325192-tf-12
+
+
+## Evidências e limitações do experimento
+
+O servidor MCP foi conectado ao Kiro, que reconheceu as seis Tools.
+
+Foi confirmada a execução de `buscar_mensagens` após a pergunta
+"Alguém comentou sobre Docker no chat?", utilizando a descrição completa.
+
+Os testes técnicos de `tools/list`, `tools/call`, busca sem diferenciar
+maiúsculas e minúsculas e retorno de lista vazia foram aprovados.
+
+O experimento comparativo de cinco perguntas com cada versão da
+description não foi concluído. Os campos sem resultados permanecem
+em branco no CSV, sem resultados presumidos.
+
+As capturas do Kiro estão anexadas neste diretório.
